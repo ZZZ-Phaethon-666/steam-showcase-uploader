@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steam Showcase Uploader</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/48.png" alt="" width="40" height="40">
+      <div>
+        <h1 data-t="title"></h1>
+        <p class="muted" data-t="subtitle"></p>
+      </div>
+    </header>
+
+    <section id="status" class="status">
+      <span id="statusDot" class="dot"></span>
+      <span id="statusText"></span>
+      <button id="openChat" type="button" hidden data-t="openChat"></button>
+      <p id="loginHint" class="muted small" hidden data-t="needLogin"></p>
+    </section>
+
+    <section>
+      <h2 data-t="step1"></h2>
+      <div id="drop" class="drop">
+        <label class="button">
+          <span data-t="pick"></span>
+          <input id="files" type="file" accept=".gif,.png,.jpg,.jpeg,image/gif,image/png,image/jpeg" multiple hidden>
+        </label>
+        <span class="muted" data-t="dropHint"></span>
+      </div>
+      <table id="table" hidden>
+        <thead>
+          <tr><th>#</th><th></th><th data-t="colFile"></th><th data-t="colSize"></th><th data-t="colBytes"></th><th data-t="colTitle"></th><th data-t="colStatus"></th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2 data-t="step2"></h2>
+      <label class="field">
+        <span data-t="titleTemplate"></span>
+        <input id="template" type="text" value="{name}" maxlength="100" spellcheck="false">
+      </label>
+      <p class="muted small" data-t="titleTemplateHint"></p>
+      <label class="check">
+        <input id="fix" type="checkbox" checked>
+        <span data-t="fix"></span>
+      </label>
+      <p class="muted small indent" data-t="fixHint"></p>
+      <label class="field">
+        <span data-t="visibility"></span>
+        <select id="visibility">
+          <option value="0" data-t="visPublic"></option>
+          <option value="1" data-t="visFriends"></option>
+          <option value="2" data-t="visPrivate"></option>
+        </select>
+      </label>
+      <label class="check">
+        <input id="rights" type="checkbox">
+        <span data-t="rights"></span>
+      </label>
+    </section>
+
+    <section>
+      <h2 data-t="step3"></h2>
+      <div class="actions">
+        <button id="start" type="button" class="primary" disabled data-t="start"></button>
+        <button id="stop" type="button" hidden data-t="stop"></button>
+        <button id="clear" type="button" data-t="clear"></button>
+      </div>
+      <div id="agreement" hidden>
+        <a href="https://steamcommunity.com/sharedfiles/workshoplegalagreement" target="_blank" rel="noopener" data-t="agreementLink"></a>
+      </div>
+      <div id="results" hidden>
+        <h3 data-t="results"></h3>
+        <textarea id="ids" rows="4" readonly></textarea>
+        <div class="actions">
+          <button id="copy" type="button" data-t="copyIds"></button>
+          <a class="button" href="https://steamcommunity.com/my/edit/showcases" target="_blank" rel="noopener" data-t="openShowcases"></a>
+        </div>
+        <p class="muted small" data-t="nextSteps"></p>
+      </div>
+    </section>
+
+    <footer class="muted small">
+      <p data-t="risk"></p>
+      <p data-t="credit"></p>
+    </footer>
+  </main>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
