@@ -14,9 +14,9 @@ A Chrome extension that publishes GIF slices as Steam Workshop items, so they ca
 
 ## 安装
 
-1. 打开 <https://github.com/ZZZ-Phaethon-666/steam-showcase-uploader>，下载本仓库（绿色 **Code** 按钮 → **Download ZIP**），解压。
+1. 到 [Releases](https://github.com/ZZZ-Phaethon-666/steam-showcase-uploader/releases/latest) 下载 `steam-showcase-uploader-v1.0.0.zip`，解压到一个固定的位置（以后别删，Chrome 每次启动都从那里加载）。
 2. Chrome 打开 `chrome://extensions`，打开右上角的 **开发者模式**。
-3. 点 **加载已解压的扩展程序**，选择解压出来的 `extension` 文件夹。
+3. 点 **加载已解压的扩展程序**，选择解压出来、里面直接有 `manifest.json` 的那个文件夹。（如果下载的是整个仓库，就选其中的 `extension` 文件夹。）
 4. 工具栏会多一个蓝色图标（五根竖条加一个向上的箭头）。
 
 Edge 也可以：打开 `edge://extensions`，步骤相同。
@@ -79,7 +79,7 @@ npm test   # 离线测试：用一个假的 Steam 连接检查消息编码和安
 
 **Unofficial.** It uses your logged-in Steam Chat page to publish items through the Steam client's internal protocol. Valve can block this at any time; use at your own risk. The extension never reads, stores or sends your password or login.
 
-**Install:** download this repository, open `chrome://extensions`, turn on Developer mode, choose **Load unpacked** and pick the `extension` folder.
+**Install:** download `steam-showcase-uploader-v1.0.0.zip` from [Releases](https://github.com/ZZZ-Phaethon-666/steam-showcase-uploader/releases/latest) and unzip it somewhere permanent, open `chrome://extensions`, turn on Developer mode, choose **Load unpacked** and pick the unzipped folder (the one that directly contains `manifest.json`).
 
 **Use:** open <https://steamcommunity.com/chat> and sign in, click the extension icon, add your GIF slices (sorted by file name), keep "Stop Steam from shrinking it" checked, choose **Public**, confirm you have the right to publish them, and press **Start upload**. Then add a **My Workshop Showcase** in Edit Profile → Showcases and put the items into the slots in order.
 
