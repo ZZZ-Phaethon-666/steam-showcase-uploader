@@ -1,6 +1,6 @@
 {
   "name": "steam-showcase-uploader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Chrome extension that publishes GIF slices as Workshop items for Steam profile showcases.",
