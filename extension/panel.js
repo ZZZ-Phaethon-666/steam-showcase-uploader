@@ -77,7 +77,7 @@ async function addFiles(fileList) {
   render();
 }
 
-$('files').addEventListener('change', event => { addFiles(event.target.files); event.target.value = ''; });
+$('files').addEventListener('change', event => { addFiles([...event.target.files]); event.target.value = ''; });
 const drop = $('drop');
 drop.addEventListener('dragover', event => { event.preventDefault(); drop.classList.add('over'); });
 drop.addEventListener('dragleave', () => drop.classList.remove('over'));
